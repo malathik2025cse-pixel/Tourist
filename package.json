@@ -1,0 +1,20 @@
+{
+  "name": "tourist",
+  "version": "1.0.0",
+  "description": "Tourist Guide & Local Experience Finder is a full-stack web application that helps tourists discover local tour guides, explore tourist attractions and experience local culture and activities. It allows tourists to search guides, view their profiles and book guided tours, while admins manage guides, destinations and booking requests",
+  "license": "ISC",
+  "author": "Malathi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2"
+  }
+}
